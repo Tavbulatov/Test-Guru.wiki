@@ -1,4 +1,2 @@
-
-![ER - diagram drawio](https://user-images.githubusercontent.com/100569903/175029256-90f29813-c1b7-43fa-826e-fe9204f2b4fc.png)
-
+![ER - Diagram drawio](https://user-images.githubusercontent.com/100569903/175105888-a3d03ec1-5c3b-4702-b5ea-2e11f4d1f83c.png)
 
